@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Leprechaun.Api/Leprechaun.Api.csproj" />
+  <Project Path="Leprechaun.Application/Leprechaun.Application.csproj" />
+  <Project Path="Leprechaun.Domain/Leprechaun.Domain.csproj" />
+  <Project Path="Leprechaun.Infrastructure/Leprechaun.Infrastructure.csproj" />
+  <Project Path="Leprechaun.Tests.Integration/Leprechaun.Tests.Integration.csproj" />
+  <Project Path="Leprechaun.Tests.Unit/Leprechaun.Tests.Unit.csproj" />
+</Solution>
